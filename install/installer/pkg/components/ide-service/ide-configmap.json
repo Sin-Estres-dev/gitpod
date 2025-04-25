@@ -647,6 +647,14 @@
         "allowPin": true,
         "versions": [
           {
+            "version": "2025.1",
+            "image": "{{.Repository}}/ide/phpstorm:commit-dbc0311e23aa7427b612c0957498213073e592b0",
+            "imageLayers": [
+              "{{.Repository}}/ide/jb-backend-plugin:commit-dbc0311e23aa7427b612c0957498213073e592b0",
+              "{{.Repository}}/ide/jb-launcher:commit-dbc0311e23aa7427b612c0957498213073e592b0"
+            ]
+          },
+          {
             "version": "2024.3.3",
             "image": "{{.Repository}}/ide/phpstorm:commit-cbc17ce62a85256bc24731b29f571808062e0b51",
             "imageLayers": [
@@ -1199,6 +1207,14 @@
         ],
         "allowPin": true,
         "versions": [
+          {
+            "version": "2025.1",
+            "image": "{{.Repository}}/ide/rustrover:commit-dbc0311e23aa7427b612c0957498213073e592b0",
+            "imageLayers": [
+              "{{.Repository}}/ide/jb-backend-plugin:commit-dbc0311e23aa7427b612c0957498213073e592b0",
+              "{{.Repository}}/ide/jb-launcher:commit-dbc0311e23aa7427b612c0957498213073e592b0"
+            ]
+          },
           {
             "version": "2024.3.4",
             "image": "{{.Repository}}/ide/rustrover:commit-cbc17ce62a85256bc24731b29f571808062e0b51",
