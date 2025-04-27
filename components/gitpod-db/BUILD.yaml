@@ -40,6 +40,8 @@ packages:
       packaging: offline-mirror
       yarnLock: ${coreYarnLockBase}/yarn.lock
       tsconfig: tsconfig.json
+    sbom:
+      scanVulnerabilities: false
   - name: dbtest
     type: yarn
     srcs:

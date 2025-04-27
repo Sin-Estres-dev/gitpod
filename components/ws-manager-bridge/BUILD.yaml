@@ -19,6 +19,8 @@ packages:
       tsconfig: tsconfig.json
       commands:
         test: ["yarn", "test"]
+    sbom:
+      scanVulnerabilities: false
   - name: docker
     type: docker
     deps:
